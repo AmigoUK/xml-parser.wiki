@@ -1,1 +1,61 @@
-Welcome to the xml-parser wiki!
+<!-- Strona generowana automatycznie z Pomocy w panelu (docs/pomoc w repozytorium) — nie edytuj w Wiki, zmiany zostaną nadpisane przy następnym wydaniu. -->
+
+# Pomoc
+
+Jak korzystać z parsera faktur: od pierwszej faktury nowego dostawcy po integrację przez REST API. Tematy są zilustrowane zrzutami ekranu panelu z fikcyjnymi danymi demo — kliknij zrzut, aby zobaczyć go w pełnym rozmiarze.
+
+## Szybki start w 5 krokach
+
+1. **Zaloguj się** — Panel wymaga konta; tryb demo pokazuje e-mail konta na stronie „O demo”.
+2. **Wgraj fakturę** — „Wgraj fakturę” w menu (XML, JSON lub CSV) albo wyślij ją przez REST API.
+3. **Rozwiąż problemy od góry** — Faktura nowego dostawcy trafia do „Kolejki” — wybieraj podpowiedzi, zaczynając od rozpoznania dostawcy.
+4. **Zdecyduj, co zapamiętać** — „Zapamiętaj w szablonie” uczy system; „tylko ta faktura” dotyczy jednego dokumentu.
+5. **Kolejne faktury przejdą same** — Następna faktura tego dostawcy zostanie zatwierdzona automatycznie, jeśli nie pojawi się nic nowego.
+
+## Tematy
+
+### [Jak to działa](Jak-to-działa)
+
+Droga faktury od pliku do zatwierdzonego dokumentu i na czym polega „uczenie”.
+
+### [Pierwsza faktura dostawcy](Pierwsza-faktura-dostawcy)
+
+Negocjacja w widoku dokumentu: „tylko ta faktura” albo „zapamiętaj w szablonie”.
+
+### [Edytor mapowań](Edytor-mapowań)
+
+Pełnoekranowy edytor reguł szablonu i wszystkie transformacje z białej listy.
+
+### [Szablony i wersje](Szablony-i-wersje)
+
+Wersje szablonu, porównywanie, przywracanie i usuwanie.
+
+### [Jednostki, aliasy i przeliczniki](Jednostki,-aliasy-i-przeliczniki)
+
+Jak jednostka z faktury staje się naszą jednostką i jak działa przelicznik.
+
+### [Kartoteka i mapowania towarów](Kartoteka-i-mapowania-towarów)
+
+Kartoteka towarów, import CSV i przypisywanie pozycji po kodzie, GTIN lub nazwie.
+
+### [Statusy i problemy](Statusy-i-problemy)
+
+Wszystkie statusy dokumentu i kody problemów — co znaczą i jak je rozwiązać.
+
+### [REST API](REST-API)
+
+Klucze API, przykłady curl dla każdego endpointu, kody odpowiedzi i limity.
+
+### [Integracja z własną aplikacją](Integracja-z-własną-aplikacją)
+
+Przewodnik krok po kroku: wysyłka, odbiór wyniku, synchronizacja zmian statusów, ponowienia i gotowy kod w Pythonie, PHP, JavaScripcie i powłoce.
+
+### [Najczęstsze pytania](Najczęstsze-pytania)
+
+Krótkie odpowiedzi na pytania, które pojawiają się najczęściej.
+
+**Najważniejsze limity tej instancji**
+
+- Plik faktury: maks. 10 MB.
+- Pozycji na fakturze: maks. 5 000.
+- Węzłów drzewa (elementy, atrybuty, komórki CSV): maks. 200 000.

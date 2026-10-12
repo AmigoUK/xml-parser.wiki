@@ -6,6 +6,7 @@
 - **[Najczęstsze pytania (FAQ)](Najczęstsze-pytania)**
 - [Jak to działa](Jak-to-działa)
 - [Pierwsza faktura dostawcy](Pierwsza-faktura-dostawcy)
+- [Zestaw demo „Miesiąc faktur”](Zestaw-demo-„Miesiąc-faktur”)
 - [Edytor mapowań](Edytor-mapowań)
 - [Szablony i wersje](Szablony-i-wersje)
 - [Jednostki, aliasy i przeliczniki](Jednostki,-aliasy-i-przeliczniki)

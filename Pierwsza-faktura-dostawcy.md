@@ -6,7 +6,7 @@ Pierwsza faktura nowego dostawcy prawie zawsze trafia do **Kolejki** ze statusem
 
 ![Lista dokumentów w kolejce do wyjaśnienia z dostawcą, plikiem i liczbą problemów](https://raw.githubusercontent.com/AmigoUK/xml-parser/main/app/static/screenshots/03-kolejka.png)
 
-*Kolejka do wyjaśnienia: pierwsze faktury nowych dostawców (gamma-ubl.xml, epsilon.json, zeta.csv) ze statusem „Do wyjaśnienia” i liczbą problemów; numer w kolumnie „#” otwiera widok dokumentu.*
+*Kolejka do wyjaśnienia: sześć pierwszych faktur zestawu demo oraz próbki gamma-ubl.xml, epsilon.json, zeta.csv ze statusem „Do wyjaśnienia” i liczbą problemów; numer w kolumnie „#” otwiera widok dokumentu.*
 
 ## Widok dokumentu
 
@@ -36,6 +36,8 @@ Aliasów, przeliczników i mapowań towarów nie da się zapamiętać, dopóki d
 ## Ponowne przetworzenie
 
 Każde rozwiązanie problemu (poza „Odrzuć”) przetwarza dokument ponownie. Ręcznie — przyciskiem „Przetwórz ponownie” (np. po zmianie kartoteki, słowników albo szablonu w edytorze) albo przez API (`POST /api/v1/documents/{id}/reprocess`). Dokument odrzucony ręcznie pozostaje odrzucony, dopóki nie użyjesz „Przywróć”.
+
+Chcesz przećwiczyć to na całym miesiącu faktur? Zobacz [zestaw demo „Miesiąc faktur”](Zestaw-demo-„Miesiąc-faktur”).
 
 ## Przykład: alfa-1.xml → alfa-2.xml
 
